@@ -1,1 +1,66 @@
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        h1{
+            color: green;
+        }body{
+            background-color: whitesmoke;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Medical Department</h1>
+        <p>Welcome to our department!</p>
+    </header>
+    <nav>
+        <a href="#about">About</a> |
+        <a href="#courses">Courses</a> |
+        <a href="#faculty">Faculty</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+    <main>
+        <section id="about">
+            <h2>About Us</h2>
+<p>
+   Our department is dedicated to improving healthcare services and providing quality medical education to students.
+We aim to develop skilled medical professionals who can contribute to society through knowledge and compassion.
+We believe that quality healthcare is the foundation of a healthy and happy society.
+Our mission is to promote medical awareness, encourage healthy lifestyles, and support people in making better healthcare decisions.
+We focus on combining modern technology with medical knowledge to improve healthcare experiences and make essential information more accessible.
+We encourage <b>continuous learning, research, and innovation</b> to keep up with the latest developments in the medical field.
+Our department values teamwork, honesty, responsibility, and dedication in every aspect of healthcare and education.
+We strive to create a supportive environment where students can develop their skills.
+<p>
+    Our vision is to build a healthier society where every individual has access to quality healthcare services and reliable medical information. We aspire to create a future where medical education, advanced technology, and compassionate care work together to improve people's lives. We aim to encourage innovation, promote preventive healthcare, and spread awareness about the importance of physical and mental well-being. We want to inspire future medical professionals to become knowledgeable, responsible, and caring individuals who serve society with dedication and honesty. 
+<h3><u>Our Mission</u></h3>
+<p>
+    Our mission is to provide reliable healthcare information, promote medical awareness, and encourage people to adopt healthier lifestyles. We are committed to supporting quality medical education and helping students develop the knowledge, skills, and values needed to contribute positively to society. We aim to make healthcare information easy to understand and accessible to people from different backgrounds. Through continuous learning, research, and the use of modern technology, we strive to improve healthcare awareness and promote preventive care.
+        <section id="courses">
+    <h2>Our Medical Courses</h2>
+    <article>
+        <h3>MBBS</h3>
+        <p>
+        This program provides students with the knowledge and skills 
+        required to pursue a career in medical science and healthcare.
+        </p>
+    </article>
+    <article>
+        <h3>B.Sc. Nursing</h3>
+        <p>
+            This program teaches students about nursing practices, 
+            patient care, and the delivery of healthcare services.
+        </p>
+    </article>
+        <aside>
+            <u><h3>Notice Board</h3></u>
+            <b><p><u>Admissions are open!</p></b></u>
+        </aside>
+    </main>
+    <footer id="contact">
+        <p><b>Email</b>: cdue.becse26.edu@gmail.com</p>
+        <p><b>Phone</b>: 70185XXXXX</p>
+    </footer>
+</body>
+</html>
