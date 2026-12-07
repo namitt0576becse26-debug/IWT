@@ -1,1 +1,6 @@
-
+AIM :
+The aim of this experiment is to design and develop a structured and informative webpage for a Medical Department using HTML5 and basic CSS. The webpage is created to provide information about the department, its vision, mission, medical courses, admission notices, and contact details in a simple and user-friendly manner.
+This experiment focuses on understanding and implementing HTML5 semantic elements such as <header>, <nav>, <main>, <section>, <article>, <aside>, and <footer> to organize webpage content effectively. These elements help improve the readability, accessibility, and structure of the website.
+The experiment also aims to demonstrate the use of internal CSS for styling webpage elements, including heading colours and background colours, to enhance the visual appearance of the website. Navigation links are included to demonstrate internal linking and allow users to access corresponding sections when available.
+Additionally, HTML formatting tags such as bold, underline, headings, and paragraphs are used to present information clearly and highlight important content. The webpage provides information about medical courses such as MBBS and B.Sc. Nursing, along with admission notices and departmental contact information.
+The overall objective is to develop practical knowledge of HTML5 and CSS, understand semantic webpage design, and improve fundamental web development skills by creating an informative and well-organized departmental website.
