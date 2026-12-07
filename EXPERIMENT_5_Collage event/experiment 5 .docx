@@ -1,1 +1,48 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        h1{
+            text-align: center;background-color: yellowgreen;
+        }
+    </style>
+</head>
+<body>
+    <h1>College Annual Fest 2026</h1>
+    <h2>About the Event</h2>
+    <p>Welcome to our college annual fest.
+        The Annual Event of our college is one of the most exciting
+        and memorable occasions of the academic year. It provides
+        students with an opportunity to showcase their talents,
+        creativity, and skills beyond academics.
+        The event includes dance performances, singing competitions,
+        music shows, drama, fashion shows, and various cultural
+        activities. It encourages students to build confidence,
+        develop teamwork, and create unforgettable memories.
+        Our annual event celebrates unity, creativity, friendship,
+        and student achievements.
+    </p>
+    <p>
+    Devolve is an exciting music event that brings people together
+    through music, entertainment, and unforgettable experiences.
+    The event features energetic performances, amazing sound systems,
+    colourful lights, and a lively atmosphere that music lovers enjoy.
+    It provides an opportunity for friends to come together, enjoy
+   live music, dance, and create wonderful memories.</p>
+    </p>
+    <h2>Event Image</h2>
+    <img src="myphoto1.jpeg" widhth = "400" height="250"> 
+    <h2>Event Audio</h2>
+    <audio controls>
+        <source src="myaudio.mpeg" type="audio/mpeg">
+        Your browser does not support audio.
+    </audio>
+
+    <h2>Event Video</h2>
+    <video width="300" height="200" controls>
+        <source src="myvideo1.mp4" type="video/mp4">
+        Your browser does not support video.
+    </video>
+</body>
+</html>
